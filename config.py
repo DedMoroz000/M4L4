@@ -1,1 +1,1 @@
-TOKEN = '7354187699:AAFjphXqBSUoon8zg6nwVMbod_o2d8Bb7kE'
+TOKEN = ''
